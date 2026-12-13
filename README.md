@@ -59,4 +59,3 @@ build.bat
 Output binary: `build\opencode_unlimited.exe`
 
 Linked libraries: `ws2_32 iphlpapi shell32 user32 gdi32 comctl32 ole32 dwmapi advapi32`.
-"# open-code-unlimited" 
